@@ -319,7 +319,7 @@ export default function CarromBoard({
         ref={canvasRef}
         style={{
           cursor: isHumanTurn ? 'crosshair' : 'default',
-          touchAction: 'none',
+          touchAction: 'pinch-zoom',
           borderRadius: '16px',
           boxShadow: '0 25px 70px rgba(0,0,0,0.8), 0 0 20px rgba(251, 191, 36, 0.15)',
           maxWidth: '100%',
