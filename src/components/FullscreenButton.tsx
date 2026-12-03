@@ -12,6 +12,8 @@ export default function FullscreenButton({ floating = false }: Props) {
 
   return (
     <button
+      type="button"
+      aria-label={isFullscreen ? 'Quitter le plein écran (Échap)' : 'Passer en plein écran'}
       onClick={toggleFullscreen}
       className={`${baseClass} ${floatingClass}`}
       title={isFullscreen ? 'Quitter le plein écran (Échap)' : 'Passer en plein écran'}

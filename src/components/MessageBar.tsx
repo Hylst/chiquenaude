@@ -55,6 +55,8 @@ export default function MessageBar({ gameState, onReset, onHint }: Props) {
 
       {phase === 'aiming' && !isAi && onHint && (
         <button
+          type="button"
+          aria-label="Suggérer un bon coup"
           onClick={onHint}
           className="flex-shrink-0 px-3 py-2 rounded-xl bg-blue-500/20 hover:bg-blue-500/30 border border-blue-500/40 text-blue-300 hover:text-blue-200 font-black text-xs uppercase tracking-wider transition-all active:scale-95 flex items-center gap-1.5 shadow-lg"
           title="Suggérer un bon coup"

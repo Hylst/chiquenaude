@@ -142,6 +142,8 @@ export default function App() {
 
         <div className="flex items-center gap-2.5">
           <button
+            type="button"
+            aria-label="Règles"
             onClick={() => setShowRulesModal(true)}
             className="px-4 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 border border-stone-700/80 text-amber-300 hover:text-amber-200 font-black text-xs uppercase tracking-wider transition-all shadow active:scale-95 flex items-center gap-1.5"
           >

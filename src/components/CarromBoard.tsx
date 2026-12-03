@@ -344,6 +344,8 @@ export default function CarromBoard({
               📐
             </span>
             <button
+              type="button"
+              aria-label="Pivoter légèrement à gauche"
               onClick={() => tweakAngle(-0.02)}
               className="w-8 h-8 rounded-lg bg-stone-800 hover:bg-stone-700 active:scale-95 text-stone-200 font-black text-sm flex items-center justify-center transition-all shadow"
               title="Pivoter légèrement à gauche"
@@ -351,6 +353,8 @@ export default function CarromBoard({
               ↶
             </button>
             <button
+              type="button"
+              aria-label="Pivoter légèrement à droite"
               onClick={() => tweakAngle(0.02)}
               className="w-8 h-8 rounded-lg bg-stone-800 hover:bg-stone-700 active:scale-95 text-stone-200 font-black text-sm flex items-center justify-center transition-all shadow"
               title="Pivoter légèrement à droite"
@@ -362,6 +366,8 @@ export default function CarromBoard({
               💪
             </span>
             <button
+              type="button"
+              aria-label="Réduire la puissance"
               onClick={() => tweakPower(-0.05)}
               className="w-8 h-8 rounded-lg bg-stone-800 hover:bg-stone-700 active:scale-95 text-stone-200 font-black text-sm flex items-center justify-center transition-all shadow"
               title="Réduire la puissance"
@@ -369,6 +375,8 @@ export default function CarromBoard({
               −
             </button>
             <button
+              type="button"
+              aria-label="Augmenter la puissance"
               onClick={() => tweakPower(0.05)}
               className="w-8 h-8 rounded-lg bg-stone-800 hover:bg-stone-700 active:scale-95 text-stone-200 font-black text-sm flex items-center justify-center transition-all shadow"
               title="Augmenter la puissance"
