@@ -194,6 +194,7 @@ export default function App() {
           <span className="font-black text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20">
             IA
           </span>
+          <span>· Graphismes générés par IA</span>
         </div>
         <p className="text-center sm:text-right">
           © 2026 Carrom App • Graphismes & Audio HD • Propulsé par React & Canvas
